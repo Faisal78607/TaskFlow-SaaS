@@ -1,0 +1,276 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+line-height:1.6;
+overflow-x:hidden;
+}
+
+img{
+max-width:100%;
+display:block;
+}
+
+/* Header */
+
+header{
+background:linear-gradient(120deg,#0d6efd,#4facfe);
+color:white;
+padding-bottom:80px;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+position:relative;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+font-weight:600;
+}
+
+.menu-btn{
+display:none;
+font-size:30px;
+cursor:pointer;
+}
+
+
+/* Hero */
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px 8%;
+gap:50px;
+}
+
+.hero-text{
+flex:1;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.btn{
+background:white;
+color:#0d6efd;
+padding:15px 30px;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+}
+
+.hero-image{
+flex:1;
+}
+
+.hero-image img{
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+
+/* Sections */
+
+.features,
+.pricing,
+.testimonials,
+.contact{
+padding:80px 8%;
+text-align:center;
+}
+
+.features h2,
+.pricing h2,
+.testimonials h2,
+.contact h2{
+font-size:40px;
+margin-bottom:40px;
+}
+
+.feature-grid,
+.price-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+}
+
+.card,
+.plan{
+padding:30px;
+border-radius:20px;
+box-shadow:0 4px 15px rgba(0,0,0,.1);
+}
+
+.card img{
+width:70px;
+margin:auto;
+margin-bottom:20px;
+}
+
+.featured{
+transform:scale(1.05);
+}
+
+.plan button,
+.contact button{
+background:#0d6efd;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:30px;
+margin-top:20px;
+cursor:pointer;
+}
+
+
+/* Testimonial */
+
+.testimonial-box{
+max-width:600px;
+margin:auto;
+padding:30px;
+border-radius:20px;
+box-shadow:0 4px 15px rgba(0,0,0,.1);
+}
+
+#avatar{
+width:80px;
+height:80px;
+border-radius:50%;
+margin:auto;
+margin-bottom:20px;
+}
+
+
+/* Contact */
+
+.contact form{
+max-width:600px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+input,
+textarea{
+padding:15px;
+border:1px solid #ddd;
+border-radius:10px;
+width:100%;
+}
+
+
+/* Footer */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.feature-grid,
+.price-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+
+@media(max-width:768px){
+
+.menu-btn{
+display:block;
+}
+
+.nav-links{
+display:none;
+flex-direction:column;
+position:absolute;
+top:70px;
+right:20px;
+background:#0d6efd;
+padding:20px;
+border-radius:15px;
+width:200px;
+}
+
+.nav-links.show{
+display:flex;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.feature-grid,
+.price-grid{
+grid-template-columns:1fr;
+}
+
+.featured{
+transform:none;
+}
+
+}
+
+
+@media(max-width:576px){
+
+.hero h1{
+font-size:32px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+.features h2,
+.pricing h2,
+.testimonials h2,
+.contact h2{
+font-size:30px;
+}
+
+}
